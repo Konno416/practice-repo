@@ -1,0 +1,1 @@
+This is a discord bot made using the tutorial on CodeDex for a meme bot. Short, sweet, and straight to the point, gotta love it!
